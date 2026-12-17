@@ -1,0 +1,553 @@
+{
+  "schema": "mimicry-experience-graph/1",
+  "id": "auditoria-interfaces-20261217-rip",
+  "date": "2026-12-17",
+  "owner": "Douglas Corrêa Cavasso",
+  "role": "RIP",
+  "nodes": [
+    {
+      "id": "capturas-49994877755",
+      "type": "evidence",
+      "label": "Auditoria estrutural de seis aplicações desktop",
+      "status": "observed",
+      "source": "https://github.com/douglascorreacavasso/Marketron/tree/evidencias/telas-49994877755/documentos/capturas/rodada-visual/",
+      "tags": [
+        "ui",
+        "qa"
+      ],
+      "metrics": {
+        "pesquisador": {
+          "schema": 1,
+          "perfil": "desktop",
+          "homologado": false,
+          "normas": [
+            "PTSA v1.0",
+            "Universal 2026-12-15"
+          ],
+          "checks": [
+            {
+              "id": "perfil",
+              "estado": "observado",
+              "evidencia": "desktop"
+            },
+            {
+              "id": "index",
+              "estado": "observado",
+              "evidencia": "index.html"
+            },
+            {
+              "id": "readme",
+              "estado": "observado",
+              "evidencia": "README.md"
+            },
+            {
+              "id": "documentacao",
+              "estado": "observado",
+              "evidencia": [
+                "documentos"
+              ]
+            },
+            {
+              "id": "testes",
+              "estado": "observado",
+              "evidencia": [
+                "tests"
+              ]
+            },
+            {
+              "id": "manifesto_release",
+              "estado": "pendente",
+              "evidencia": "release.json; formatos equivalentes precisam de revisão"
+            },
+            {
+              "id": "instalador_windows_raiz",
+              "estado": "verificar_release_ou_instalador_ausente",
+              "evidencia": []
+            },
+            {
+              "id": "instalacao_nativa",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "atualizacao_mesmo_produto",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "preservacao_dados",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "rollback",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "links_e_integridade",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "regressao",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "auditoria_independente",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            }
+          ]
+        },
+        "criador": {
+          "schema": 1,
+          "perfil": "desktop",
+          "homologado": false,
+          "normas": [
+            "PTSA v1.0",
+            "Universal 2026-12-15"
+          ],
+          "checks": [
+            {
+              "id": "perfil",
+              "estado": "observado",
+              "evidencia": "desktop"
+            },
+            {
+              "id": "index",
+              "estado": "observado",
+              "evidencia": "index.html"
+            },
+            {
+              "id": "readme",
+              "estado": "observado",
+              "evidencia": "README.md"
+            },
+            {
+              "id": "documentacao",
+              "estado": "observado",
+              "evidencia": [
+                "documentos"
+              ]
+            },
+            {
+              "id": "testes",
+              "estado": "observado",
+              "evidencia": [
+                "tests"
+              ]
+            },
+            {
+              "id": "manifesto_release",
+              "estado": "pendente",
+              "evidencia": "release.json; formatos equivalentes precisam de revisão"
+            },
+            {
+              "id": "instalador_windows_raiz",
+              "estado": "verificar_release_ou_instalador_ausente",
+              "evidencia": []
+            },
+            {
+              "id": "instalacao_nativa",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "atualizacao_mesmo_produto",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "preservacao_dados",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "rollback",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "links_e_integridade",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "regressao",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "auditoria_independente",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            }
+          ]
+        },
+        "publicador": {
+          "schema": 1,
+          "perfil": "desktop",
+          "homologado": false,
+          "normas": [
+            "PTSA v1.0",
+            "Universal 2026-12-15"
+          ],
+          "checks": [
+            {
+              "id": "perfil",
+              "estado": "observado",
+              "evidencia": "desktop"
+            },
+            {
+              "id": "index",
+              "estado": "observado",
+              "evidencia": "index.html"
+            },
+            {
+              "id": "readme",
+              "estado": "observado",
+              "evidencia": "README.md"
+            },
+            {
+              "id": "documentacao",
+              "estado": "observado",
+              "evidencia": [
+                "documentos"
+              ]
+            },
+            {
+              "id": "testes",
+              "estado": "observado",
+              "evidencia": [
+                "tests"
+              ]
+            },
+            {
+              "id": "manifesto_release",
+              "estado": "pendente",
+              "evidencia": "release.json; formatos equivalentes precisam de revisão"
+            },
+            {
+              "id": "instalador_windows_raiz",
+              "estado": "verificar_release_ou_instalador_ausente",
+              "evidencia": []
+            },
+            {
+              "id": "instalacao_nativa",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "atualizacao_mesmo_produto",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "preservacao_dados",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "rollback",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "links_e_integridade",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "regressao",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "auditoria_independente",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            }
+          ]
+        },
+        "analista": {
+          "schema": 1,
+          "perfil": "desktop",
+          "homologado": false,
+          "normas": [
+            "PTSA v1.0",
+            "Universal 2026-12-15"
+          ],
+          "checks": [
+            {
+              "id": "perfil",
+              "estado": "observado",
+              "evidencia": "desktop"
+            },
+            {
+              "id": "index",
+              "estado": "observado",
+              "evidencia": "index.html"
+            },
+            {
+              "id": "readme",
+              "estado": "observado",
+              "evidencia": "README.md"
+            },
+            {
+              "id": "documentacao",
+              "estado": "observado",
+              "evidencia": [
+                "documentos"
+              ]
+            },
+            {
+              "id": "testes",
+              "estado": "observado",
+              "evidencia": [
+                "tests"
+              ]
+            },
+            {
+              "id": "manifesto_release",
+              "estado": "pendente",
+              "evidencia": "release.json; formatos equivalentes precisam de revisão"
+            },
+            {
+              "id": "instalador_windows_raiz",
+              "estado": "verificar_release_ou_instalador_ausente",
+              "evidencia": []
+            },
+            {
+              "id": "instalacao_nativa",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "atualizacao_mesmo_produto",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "preservacao_dados",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "rollback",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "links_e_integridade",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "regressao",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "auditoria_independente",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            }
+          ]
+        },
+        "foton": {
+          "schema": 1,
+          "perfil": "desktop",
+          "homologado": false,
+          "normas": [
+            "PTSA v1.0",
+            "Universal 2026-12-15"
+          ],
+          "checks": [
+            {
+              "id": "perfil",
+              "estado": "observado",
+              "evidencia": "desktop"
+            },
+            {
+              "id": "index",
+              "estado": "observado",
+              "evidencia": "index.html"
+            },
+            {
+              "id": "readme",
+              "estado": "observado",
+              "evidencia": "README.md"
+            },
+            {
+              "id": "documentacao",
+              "estado": "observado",
+              "evidencia": [
+                "documentos"
+              ]
+            },
+            {
+              "id": "testes",
+              "estado": "observado",
+              "evidencia": [
+                "tests"
+              ]
+            },
+            {
+              "id": "manifesto_release",
+              "estado": "pendente",
+              "evidencia": "release.json; formatos equivalentes precisam de revisão"
+            },
+            {
+              "id": "instalador_windows_raiz",
+              "estado": "verificar_release_ou_instalador_ausente",
+              "evidencia": []
+            },
+            {
+              "id": "instalacao_nativa",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "atualizacao_mesmo_produto",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "preservacao_dados",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "rollback",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "links_e_integridade",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "regressao",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "auditoria_independente",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            }
+          ]
+        },
+        "marketron": {
+          "schema": 1,
+          "perfil": "desktop",
+          "homologado": false,
+          "normas": [
+            "PTSA v1.0",
+            "Universal 2026-12-15"
+          ],
+          "checks": [
+            {
+              "id": "perfil",
+              "estado": "observado",
+              "evidencia": "desktop"
+            },
+            {
+              "id": "index",
+              "estado": "observado",
+              "evidencia": "index.html"
+            },
+            {
+              "id": "readme",
+              "estado": "observado",
+              "evidencia": "README.md"
+            },
+            {
+              "id": "documentacao",
+              "estado": "observado",
+              "evidencia": [
+                "documentos"
+              ]
+            },
+            {
+              "id": "testes",
+              "estado": "observado",
+              "evidencia": [
+                "testes"
+              ]
+            },
+            {
+              "id": "manifesto_release",
+              "estado": "pendente",
+              "evidencia": "release.json; formatos equivalentes precisam de revisão"
+            },
+            {
+              "id": "instalador_windows_raiz",
+              "estado": "verificar_release_ou_instalador_ausente",
+              "evidencia": []
+            },
+            {
+              "id": "instalacao_nativa",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "atualizacao_mesmo_produto",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "preservacao_dados",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "rollback",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "links_e_integridade",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "regressao",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            },
+            {
+              "id": "auditoria_independente",
+              "estado": "nao_testado",
+              "evidencia": "requer evidência de execução; inventário não aprova"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "licao-interface",
+      "type": "lesson",
+      "label": "Auditoria estrutural de seis aplicações desktop",
+      "rule": "Manifestos e instaladores requerem evidência separada; o auditor não é um motor de réplica gráfica.",
+      "status": "candidate_rule",
+      "tags": [
+        "ui",
+        "qa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "capturas-49994877755",
+      "to": "licao-interface",
+      "relation": "supports"
+    }
+  ],
+  "training_status": "not_neural_training",
+  "gep_status": "not_imported",
+  "promotion": "candidate"
+}
